@@ -1,0 +1,9 @@
+Customer,Product,Quantity,Price,Region,Total_Sales
+Ravi,Laptop,2,50000,South,100000
+Sita,Mobile,1,15000,North,15000
+Arun,Tablet,2,20000,East,40000
+Priya,Mobile,3,20000,West,60000
+Kiran,Tablet,1,20000,North,20000
+Manoj,Laptop,2,50000,East,100000
+Priya,Mobile,3,15000,West,45000
+Arun,Tablet,2,20000,East,40000
