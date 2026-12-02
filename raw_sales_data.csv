@@ -1,0 +1,12 @@
+
+Customer,Product,Quantity,Price,Region
+Ravi,Laptop,2,50000,South
+Sita,Mobile,1,15000,North
+Arun,Tablet,,20000,East
+Ravi,Laptop,2,50000,South
+Priya,Mobile,3,,West
+Kiran,Tablet,1,20000,North
+Sita,Mobile,1,15000,North
+Manoj,Laptop,,50000,East
+Priya,Mobile,3,15000,West
+Arun,Tablet,2,20000,East
